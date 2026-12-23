@@ -11,7 +11,7 @@ async function fetchNews(query) {
 
     try {
         const response = await fetch(
-            `http://localhost:3000/api/news?q=${encodeURIComponent(query)}`
+            `https://news-website-3rfm.onrender.com/api/news?q=${encodeURIComponent(query)}`
         );
 
         const data = await response.json();
